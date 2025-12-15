@@ -1,0 +1,43 @@
+# Virtual Environment
+myenv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Streamlit cache
+.streamlit/
+.streamlit/config.toml
+
+# Environment variables
+.env
+.env.local
+
+# Data files (optional - uncomment if you want to exclude)
+# users.json
+# results.json
+# questions.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+rough.py
